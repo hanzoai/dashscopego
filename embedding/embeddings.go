@@ -3,7 +3,7 @@ package embedding
 import (
 	"context"
 
-	"github.com/hanzoai/dashscopego/httpclient"
+	"hanzo.ai/dashscopego/httpclient"
 )
 
 //nolint:lll

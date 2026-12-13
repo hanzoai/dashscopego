@@ -1,4 +1,4 @@
-module github.com/hanzoai/dashscopego
+module hanzo.ai/dashscopego
 
 go 1.27.1
 

@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	httpclient "github.com/hanzoai/dashscopego/httpclient"
+	httpclient "hanzo.ai/dashscopego/httpclient"
 )
 
 //nolint:lll

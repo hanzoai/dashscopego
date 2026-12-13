@@ -16,7 +16,7 @@ import (
 	"strings"
 	"time"
 
-	_ "github.com/hanzoai/dashscopego/config" //nolint:revive
+	_ "hanzo.ai/dashscopego/config" //nolint:revive
 )
 
 type ReqOption func(c *http.Request)
