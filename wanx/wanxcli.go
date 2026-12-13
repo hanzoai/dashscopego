@@ -6,7 +6,7 @@ import (
 	"log"
 	"time"
 
-	httpclient "github.com/hanzoai/dashscopego/httpclient"
+	httpclient "hanzo.ai/dashscopego/httpclient"
 )
 
 var (

@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"time"
 
-	_ "github.com/hanzoai/dashscopego/config" //nolint:revive
+	_ "hanzo.ai/dashscopego/config" //nolint:revive
 	"github.com/gorilla/websocket"
 )
 

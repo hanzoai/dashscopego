@@ -7,11 +7,11 @@ import (
 	"fmt"
 	"strings"
 
-	embedding "github.com/hanzoai/dashscopego/embedding"
-	httpclient "github.com/hanzoai/dashscopego/httpclient"
-	"github.com/hanzoai/dashscopego/paraformer"
-	"github.com/hanzoai/dashscopego/qwen"
-	"github.com/hanzoai/dashscopego/wanx"
+	embedding "hanzo.ai/dashscopego/embedding"
+	httpclient "hanzo.ai/dashscopego/httpclient"
+	"hanzo.ai/dashscopego/paraformer"
+	"hanzo.ai/dashscopego/qwen"
+	"hanzo.ai/dashscopego/wanx"
 )
 
 type TongyiClient struct {

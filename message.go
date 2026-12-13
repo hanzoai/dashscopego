@@ -1,7 +1,7 @@
 package dashscopego
 
 import (
-	"github.com/hanzoai/dashscopego/qwen"
+	"hanzo.ai/dashscopego/qwen"
 )
 
 type (
