@@ -12,7 +12,7 @@ jobs:
   build-test:
     # The label the git-runner fleet advertises. A label nothing advertises
     # queues to the timeout instead of failing, which reports nothing at all.
-    runs-on: [hanzo-build-linux-amd64]
+    runs-on: [linux-amd64]
     steps:
       - uses: actions/checkout@v4
 
